@@ -1,7 +1,7 @@
 from pypresence import Presence
 import time
 
-CLIENT_ID = "1476498988411429007"
+CLIENT_ID = "YOUR_CLIENT_ID"
 
 RPC = Presence(CLIENT_ID)
 RPC.connect()
